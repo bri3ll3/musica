@@ -32,7 +32,6 @@ main {
     box-sizing: border-box;
 }
 
-/* Artista arriba, negro, pequeño */
 .artista {
     font-weight: bold;
     text-align: center;
@@ -41,7 +40,6 @@ main {
     width: 100%;
 }
 
-/* Franja superior del álbum (recortada) */
 .imagen-preview {
     display: block;
     width: calc(100% - 10px);
@@ -52,7 +50,6 @@ main {
     margin: 0 5px;
 }
 
-/* Título verde encima de la imagen principal */
 .titulo-cancion {
     text-align: center;
     color: #8bc34a;
@@ -66,7 +63,6 @@ main {
     box-sizing: border-box;
 }
 
-/* Imagen principal */
 .link-cancion {
     display: block;
     width: 100%;
